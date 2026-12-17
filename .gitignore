@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.keras/
+data/
+modelos/
+*.h5
+*.keras
+*.pt
+*.pth
