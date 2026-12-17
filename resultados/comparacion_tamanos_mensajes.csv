@@ -1,0 +1,9 @@
+Representación,Dimensiones,Formato,Bytes,KB
+Imagen original 28x28 RGB,28x28x3,uint8,2352,2.296875
+Imagen redimensionada 96x96 RGB,96x96x3,uint8,27648,27.0
+MobileNetV2 α=1.0,1280,float32,5120,5.0
+MobileNetV2 α=1.0,1280,float16,2560,2.5
+MobileNetV2 α=0.35,1280,float32,5120,5.0
+MobileNetV2 α=0.35,1280,float16,2560,2.5
+ResNet50,2048,float32,8192,8.0
+ResNet50,2048,float16,4096,4.0
